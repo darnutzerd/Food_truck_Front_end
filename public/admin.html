@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Curbside Cravings - Admin</title>
+
+        <link href="/assets/css/theme.css" rel="stylesheet">
+        <link rel="icon" href="/assets/img/favicons/favicon.ico">
+
+        <script src="/scripts/admin.js" defer></script>
+</head>
+
+<body>
+
+    <main class="main">
+
+        <!-- Navigation -->
+        <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+            <div class="container">
+                <a class="navbar-brand d-inline-flex" href="/">
+                    <img src="/assets/img/gallery/logo.svg" alt="Logo">
+                    <span class="text-1000 fs-3 fw-bold ms-2 text-gradient">
+                        Curbside Cravings
+                    </span>
+                </a>
+
+                <div class="navbar-nav flex-row gap-3">
+                    <a class="nav-link" href="/">Home</a>
+                    <a class="nav-link" href="/#menu">Menu</a>
+                    <a class="nav-link" href="/#events">Events</a>
+                    <a class="nav-link" href="/admin">Admin</a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Banner -->
+        <section class="py-8 bg-primary">
+            <div class="container text-center">
+                <h1 class="text-white fw-bold">Admin Dashboard</h1>
+                <p class="text-dark">Manage Menu Items and Events</p>
+            </div>
+        </section>
+
+        <!-- Admin Forms -->
+        <section class="py-5">
+            <div class="container">
+                <div class="row g-4">
+
+                    <!-- Add Menu Item -->
+                    <div class="col-md-6">
+                        <div class="card shadow-lg h-100">
+                            <div class="card-body p-4">
+
+                                <h2 class="fw-bold text-center">Add Menu Item</h2>
+                                <hr>
+
+                                <form id="menuForm">
+
+                                    <label class="form-label" for="menuName">Name</label>
+                                    <input class="form-control mb-3" id="menuName" type="text" required>
+
+                                    <label class="form-label" for="menuDescription">Description</label>
+                                    <textarea class="form-control mb-3" id="menuDescription" required></textarea>
+
+                                    <label class="form-label" for="menuPrice">Price</label>
+                                    <input class="form-control mb-3" id="menuPrice" type="number" min="0" step="0.01" required>
+
+                                    <label class="form-label" for="menuImage">Image URL</label>
+                                    <input class="form-control mb-3" id="menuImage" type="text" required>
+
+                                    <button class="btn btn-primary w-100" type="button" id="addMenu">
+                                        Add Menu Item
+                                    </button>
+
+                                </form>
+
+                                <p id="menuMessage" class="text-center mt-3"></p>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Add Event -->
+                    <div class="col-md-6">
+                        <div class="card shadow-lg h-100">
+                            <div class="card-body p-4">
+
+                                <h2 class="fw-bold text-center">Add Event</h2>
+                                <hr>
+
+                                <form id="eventForm">
+
+                                    <label class="form-label" for="eventName">Name</label>
+                                    <input class="form-control mb-3" id="eventName" type="text" required>
+
+                                    <label class="form-label" for="eventLocation">Location</label>
+                                    <input class="form-control mb-3" id="eventLocation" type="text" required>
+
+                                    <label class="form-label" for="eventDate">Date</label>
+                                    <input class="form-control mb-3" id="eventDate" type="date" required>
+
+                                    <label class="form-label" for="eventTime">Time</label>
+                                    <input class="form-control mb-3" id="eventTime" type="text" required>
+
+                                    <button class="btn btn-primary w-100" type="button" id="addEvent">
+                                        Add Event
+                                    </button>
+
+                                </form>
+
+                                <p id="eventMessage" class="text-center mt-3"></p>
+
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-1000 py-5">
+            <div class="container text-center">
+                <h3 class="text-white">Curbside Cravings</h3>
+                <p class="text-200">Good Food. Anywhere.</p>
+                <hr class="text-900">
+                <p class="text-200">&copy; 2026 Curbside Cravings</p>
+                <p class="text-200">
+                    Website template by
+                    <a class="text-200 fw-bold" href="https://themewagon.com/">
+                        ThemeWagon
+                    </a>
+                </p>
+            </div>
+        </footer>
+
+    </main>
+
+</body>
+
+</html>

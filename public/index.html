@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Curbside Cravings</title>
+
+    <link href="assets/css/theme.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@200;300;400;600;700;900&display=swap" rel="stylesheet">
+    <script src="scripts/site.js" defer></script>
+    <link rel="icon" href="assets/img/favicons/favicon.ico">
+</head>
+
+<body>
+
+    <main class="main" id="top">
+
+        <!-- Navigation -->
+        <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+            <div class="container">
+                <a class="navbar-brand d-inline-flex" href="/">
+                    <img src="assets/img/gallery/logo.svg" alt="Logo">
+                    <span class="text-1000 fs-3 fw-bold ms-2 text-gradient">
+                        Curbside Cravings
+                    </span>
+                </a>
+
+                <div class="navbar-nav flex-row gap-3">
+                    <a class="nav-link" href="/">Home</a>
+                    <a class="nav-link" href="#menu">Menu</a>
+                    <a class="nav-link" href="#events">Events</a>
+                    <a class="nav-link" href="/admin">Admin</a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero Banner -->
+        <section class="py-5 overflow-hidden bg-primary" id="home">
+            <div class="container">
+                <div class="row flex-center">
+
+                    <div class="col-md-5 col-lg-6 order-0 order-md-1 mt-8 mt-md-0">
+                        <img class="img-fluid" src="assets/img/gallery/hero-burger.png" alt="Fresh cheeseburger">
+                    </div>
+
+                    <div class="col-md-7 col-lg-6 py-8 text-md-start text-center">
+                        <h1 class="display-1 fs-md-5 fs-lg-6 fs-xl-8 text-light">
+                            Good Food. Anywhere.
+                        </h1>
+
+                        <h2 class="text-800 mb-5 fs-4">
+                            Fresh burgers, crispy fries, and your favorite street food classics.
+                        </h2>
+
+                        <a class="btn btn-danger btn-lg" href="#menu">
+                            View Menu
+                        </a>
+
+                        <a class="btn btn-light btn-lg text-dark" href="#events">
+                            Find Us
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section class="py-5" id="menu">
+            <div class="container">
+                <h2 class="fw-bold text-center mb-5">Our Menu</h2>
+
+                <div class="row row-cols-1 row-cols-md-3 g-4" id="menuItems">
+                </div>
+            </div>
+        </section>
+
+        <!-- Events Section -->
+        <section class="py-5 bg-primary-gradient" id="events">
+            <div class="container">
+                <h2 class="fw-bold text-center mb-5">Upcoming Events</h2>
+
+                <div class="row" id="eventItems">
+                    <!-- Events will be added using JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-1000 py-5">
+            <div class="container text-center">
+                <h3 class="text-white">Curbside Cravings</h3>
+                <p class="text-200">Good Food. Anywhere.</p>
+                <hr class="text-900">
+                <p class="text-200">
+                    &copy; 2026 Curbside Cravings
+                </p>
+                <p class="text-200">
+                    Website template by
+                    <a class="text-200 fw-bold" href="https://themewagon.com/">
+                        ThemeWagon
+                    </a>
+                </p>
+            </div>
+        </footer>
+
+    </main>
+
+    <script src="vendors/@popperjs/popper.min.js"></script>
+    <script src="vendors/bootstrap/bootstrap.min.js"></script>
+    <script src="vendors/is/is.min.js"></script>
+    <script src="vendors/fontawesome/all.min.js"></script>
+
+</body>
+
+</html>
